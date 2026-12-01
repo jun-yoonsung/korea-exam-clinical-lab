@@ -140,13 +140,13 @@ function PipetteDiagram() {
   return (
     <svg viewBox="0 0 280 160" className="visual-svg" role="img" aria-label="피펫 구조도">
       <rect x="90" y="10" width="20" height="50" rx="4" fill="#9aa0ad" />
-      <text x="130" y="30" fontSize="12" fill="#333">① 플런저 버튼</text>
+      <text x="130" y="30" fontSize="12" fill="#333">①</text>
       <rect x="85" y="60" width="30" height="40" rx="3" fill="#cfd3db" />
-      <text x="130" y="80" fontSize="12" fill="#333">② 볼륨 조절부</text>
+      <text x="130" y="80" fontSize="12" fill="#333">②</text>
       <polygon points="92,100 108,100 102,140 98,140" fill="#e6e8ee" stroke="#9aa0ad" />
-      <text x="130" y="115" fontSize="12" fill="#333">③ 샤프트</text>
+      <text x="130" y="115" fontSize="12" fill="#333">③</text>
       <rect x="94" y="140" width="12" height="14" fill="#f5d36b" />
-      <text x="130" y="150" fontSize="12" fill="#333">④ 팁(tip)</text>
+      <text x="130" y="150" fontSize="12" fill="#333">④</text>
     </svg>
   )
 }
@@ -155,9 +155,9 @@ function HistoStainSwatch() {
   return (
     <svg viewBox="0 0 220 90" className="visual-svg" role="img" aria-label="H&E 염색 색상 견본">
       <rect x="10" y="15" width="90" height="60" rx="6" fill="#4b3f72" />
-      <text x="55" y="88" fontSize="11" textAnchor="middle" fill="#333">핵 (A)</text>
+      <text x="55" y="88" fontSize="11" textAnchor="middle" fill="#333">(A)</text>
       <rect x="120" y="15" width="90" height="60" rx="6" fill="#e39bb0" />
-      <text x="165" y="88" fontSize="11" textAnchor="middle" fill="#333">세포질 (B)</text>
+      <text x="165" y="88" fontSize="11" textAnchor="middle" fill="#333">(B)</text>
     </svg>
   )
 }
@@ -166,16 +166,16 @@ function MicroscopeParts() {
   return (
     <svg viewBox="0 0 280 200" className="visual-svg" role="img" aria-label="현미경 구조도">
       <rect x="92" y="10" width="16" height="30" fill="#8a8f99" />
-      <text x="130" y="28" fontSize="12" fill="#333">① 접안렌즈</text>
+      <text x="130" y="28" fontSize="12" fill="#333">①</text>
       <rect x="70" y="40" width="60" height="18" rx="4" fill="#aeb4bf" />
-      <text x="140" y="52" fontSize="12" fill="#333">② 경통</text>
+      <text x="140" y="52" fontSize="12" fill="#333">②</text>
       <circle cx="100" cy="75" r="10" fill="#6b7280" />
-      <text x="130" y="79" fontSize="12" fill="#333">③ 대물렌즈</text>
+      <text x="130" y="79" fontSize="12" fill="#333">③</text>
       <rect x="50" y="95" width="100" height="10" fill="#9aa0ad" />
-      <text x="160" y="103" fontSize="12" fill="#333">④ 재물대</text>
+      <text x="160" y="103" fontSize="12" fill="#333">④</text>
       <rect x="85" y="110" width="10" height="60" fill="#8a8f99" />
       <rect x="40" y="170" width="120" height="14" rx="4" fill="#6b7280" />
-      <text x="130" y="165" fontSize="12" fill="#333">⑤ 받침대</text>
+      <text x="130" y="165" fontSize="12" fill="#333">⑤</text>
     </svg>
   )
 }
