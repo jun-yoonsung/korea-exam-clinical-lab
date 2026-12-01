@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Question } from '../types'
 import { SUBJECTS } from '../data/subjects'
 import { SUBJECT_COLOR_VAR } from '../data/subjectColors'
@@ -15,10 +15,15 @@ export function QuizScreen({ questions, onFinish }: QuizScreenProps) {
   const [index, setIndex] = useState(0)
   const [answers, setAnswers] = useState<(number | null)[]>(() => questions.map(() => null))
   const [revealed, setRevealed] = useState(false)
+  const nextButtonRef = useRef<HTMLButtonElement>(null)
 
   const question = questions[index]
   const subjectName = SUBJECTS.find((s) => s.id === question.subjectId)?.name ?? question.subjectId
   const given = answers[index]
+
+  useEffect(() => {
+    if (revealed) nextButtonRef.current?.focus()
+  }, [revealed, index])
 
   function selectChoice(choiceIndex: number) {
     if (revealed) return
@@ -84,7 +89,7 @@ export function QuizScreen({ questions, onFinish }: QuizScreenProps) {
       </ul>
 
       {revealed && (
-        <div className="explanation-box">
+        <div className="explanation-box" role="status" aria-live="polite">
           <p className="explanation-title">
             {given === question.correctIndex ? '정답입니다' : '오답입니다'}
           </p>
@@ -92,7 +97,7 @@ export function QuizScreen({ questions, onFinish }: QuizScreenProps) {
         </div>
       )}
 
-      <button type="button" className="primary-button" onClick={next} disabled={!revealed}>
+      <button type="button" ref={nextButtonRef} className="primary-button" onClick={next} disabled={!revealed}>
         {index + 1 < questions.length ? '다음 문항' : '결과 보기'}
       </button>
     </div>
