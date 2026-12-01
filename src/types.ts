@@ -7,6 +7,8 @@ export type SubjectId =
   | 'publichealth'
   | 'law'
   | 'practical'
+  | 'immunology'
+  | 'anatomy'
 
 export interface Subject {
   id: SubjectId

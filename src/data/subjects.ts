@@ -9,4 +9,6 @@ export const SUBJECTS: Subject[] = [
   { id: 'publichealth', name: '공중보건학' },
   { id: 'law', name: '의료관계법규' },
   { id: 'practical', name: '임상검사실기' },
+  { id: 'immunology', name: '면역학·혈청학' },
+  { id: 'anatomy', name: '해부생리학' },
 ]

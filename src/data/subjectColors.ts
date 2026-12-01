@@ -9,4 +9,6 @@ export const SUBJECT_COLOR_VAR: Record<SubjectId, string> = {
   publichealth: 'var(--subj-publichealth)',
   law: 'var(--subj-law)',
   practical: 'var(--subj-practical)',
+  immunology: 'var(--subj-immunology)',
+  anatomy: 'var(--subj-anatomy)',
 }
