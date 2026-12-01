@@ -7,7 +7,7 @@ function makeBank(n: number, subjectId: Question['subjectId'] = 'chemistry'): Qu
     id: `${subjectId}-${i}`,
     subjectId,
     stem: `question ${i}`,
-    choices: ['a', 'b', 'c', 'd'] as [string, string, string, string],
+    choices: ['a', 'b', 'c', 'd', 'e'] as [string, string, string, string, string],
     correctIndex: 0 as const,
     explanation: 'exp',
   }))

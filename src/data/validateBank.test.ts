@@ -7,7 +7,7 @@ function makeQuestion(overrides: Partial<Question> = {}): Question {
     id: 'q1',
     subjectId: 'chemistry',
     stem: '다음 중 옳은 것은?',
-    choices: ['A', 'B', 'C', 'D'],
+    choices: ['A', 'B', 'C', 'D', 'E'],
     correctIndex: 0,
     explanation: '해설입니다.',
     ...overrides,

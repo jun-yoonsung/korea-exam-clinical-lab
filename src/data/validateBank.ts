@@ -17,11 +17,11 @@ export function validateBank(bank: Question[]): string[] {
       errors.push(`${q.id}: unknown subjectId "${q.subjectId}"`)
     }
 
-    if (!Array.isArray(q.choices) || q.choices.length !== 4) {
-      errors.push(`${q.id}: must have exactly 4 choices`)
+    if (!Array.isArray(q.choices) || q.choices.length !== 5) {
+      errors.push(`${q.id}: must have exactly 5 choices`)
     }
 
-    if (!Number.isInteger(q.correctIndex) || q.correctIndex < 0 || q.correctIndex > 3) {
+    if (!Number.isInteger(q.correctIndex) || q.correctIndex < 0 || q.correctIndex > 4) {
       errors.push(`${q.id}: correctIndex out of range`)
     }
 

@@ -1,1 +1,57 @@
-/* design tokens — filled in during Task 5 (frontend-design pass) */
+/* design direction: H&E histology staining (indigo/eosin) + specimen-tube
+   cap colors as per-subject identifiers, set on a lab-report/requisition-form
+   layout rather than a generic SaaS card UI. See docs/superpowers/plans. */
+
+:root {
+  --color-paper: #f1f3ec;
+  --color-paper-raised: #fafbf6;
+  --color-ink: #1f2430;
+  --color-ink-soft: #565b6c;
+  --color-indigo: #433a68;
+  --color-eosin: #c65a7b;
+  --color-line: #d8dace;
+  --color-correct: #3f7d58;
+  --color-incorrect: #a8423f;
+
+  --subj-chemistry: #b8912a;
+  --subj-hematology: #8b79b5;
+  --subj-microbiology: #8a7b4e;
+  --subj-histology: #c65a7b;
+  --subj-physiology: #3f7d58;
+  --subj-publichealth: #3e7c8c;
+  --subj-law: #33415c;
+  --subj-practical: #6b7280;
+
+  --font-serif: 'Noto Serif KR', serif;
+  --font-sans: 'IBM Plex Sans KR', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --radius: 4px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-indigo);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
